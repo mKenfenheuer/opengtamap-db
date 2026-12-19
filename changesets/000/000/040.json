@@ -1,0 +1,27 @@
+{
+ "id": 40,
+ "created_at": "2026-12-13T18:10:32Z",
+ "closed_at": "2026-12-13T18:10:33Z",
+ "uid": 5,
+ "user": "Stat",
+ "tags": {
+  "created_by": "iD 2.42.3",
+  "host": "https://opengtamap.org/edit",
+  "locale": "en",
+  "imagery_used": "GTA VI map (GTADB)",
+  "changesets_count": "13",
+  "ideditor:walkthrough_progress": "welcome;navigation;startEditing",
+  "ideditor:walkthrough_started": "yes",
+  "comment": "Changed primary roads that should have been secondary around Belleville",
+  "source": "survey",
+  "warnings:close_nodes:vertices": "1",
+  "warnings:disconnected_way:highway": "1"
+ },
+ "changes_count": 90,
+ "bbox": {
+  "min_lat": 0.01336687,
+  "max_lat": 0.051478845,
+  "min_lon": -0.036364917,
+  "max_lon": -0.01126129
+ }
+}

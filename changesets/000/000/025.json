@@ -1,0 +1,18 @@
+{
+ "id": 25,
+ "created_at": "2026-11-27T18:42:09Z",
+ "closed_at": "2026-11-27T18:42:11Z",
+ "uid": 1,
+ "user": "OpenGTAMap import",
+ "tags": {
+  "comment": "Beaches, scrub and grass along the sea share the coastline: clipped to it, grown up to it where they stopped short, running over its nodes",
+  "created_by": "OpenGTAMap admin.py"
+ },
+ "changes_count": 21968,
+ "bbox": {
+  "min_lat": -0.06710129,
+  "max_lat": 0.083058637,
+  "min_lon": -0.084183755,
+  "max_lon": 0.01680417
+ }
+}

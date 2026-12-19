@@ -1,0 +1,25 @@
+{
+ "id": 35,
+ "created_at": "2026-12-12T07:16:53Z",
+ "closed_at": "2026-12-12T07:16:54Z",
+ "uid": 5,
+ "user": "Stat",
+ "tags": {
+  "created_by": "iD 2.42.3",
+  "host": "https://opengtamap.org/edit",
+  "locale": "en-CA",
+  "imagery_used": "Custom (https://opengtamap.org/tiles/{zoom}/{x}/{y}.jpg )",
+  "comment": "Marked SR 41 as Checked.",
+  "changesets_count": "8",
+  "ideditor:walkthrough_progress": "welcome;navigation;startEditing",
+  "ideditor:walkthrough_started": "yes",
+  "source": "survey"
+ },
+ "changes_count": 41,
+ "bbox": {
+  "min_lat": 0.02168307433278125,
+  "max_lat": 0.041019134,
+  "min_lon": -0.014238232,
+  "max_lon": -0.010860582
+ }
+}

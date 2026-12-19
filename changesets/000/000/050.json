@@ -1,0 +1,25 @@
+{
+ "id": 50,
+ "created_at": "2026-12-15T03:40:19Z",
+ "closed_at": "2026-12-15T03:40:20Z",
+ "uid": 5,
+ "user": "Stat",
+ "tags": {
+  "created_by": "iD 2.42.3",
+  "host": "https://opengtamap.org/edit",
+  "locale": "en",
+  "imagery_used": "GTA VI map (GTADB)",
+  "changesets_count": "19",
+  "ideditor:walkthrough_progress": "welcome;navigation;startEditing",
+  "ideditor:walkthrough_started": "yes",
+  "comment": "Cleaned up and named Grace Ave in Belville",
+  "source": "survey"
+ },
+ "changes_count": 41,
+ "bbox": {
+  "min_lat": 0.02494259258626492,
+  "max_lat": 0.026670832,
+  "min_lon": -0.016000042162548966,
+  "max_lon": -0.010783125174432723
+ }
+}

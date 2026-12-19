@@ -1,0 +1,18 @@
+{
+ "id": 13,
+ "created_at": "2026-11-27T10:10:02Z",
+ "closed_at": "2026-11-27T10:10:02Z",
+ "uid": 1,
+ "user": "OpenGTAMap import",
+ "tags": {
+  "comment": "Summits with their height and street names from GTADB landmark addresses (CC BY 4.0, gtadb.org and all contributors)",
+  "created_by": "OpenGTAMap admin.py"
+ },
+ "changes_count": 172,
+ "bbox": {
+  "min_lat": -0.049222961,
+  "max_lat": 0.069690981,
+  "min_lon": -0.053790873,
+  "max_lon": 0.018208768
+ }
+}

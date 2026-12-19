@@ -1,0 +1,18 @@
+{
+ "id": 19,
+ "created_at": "2026-11-27T11:31:40Z",
+ "closed_at": "2026-11-27T11:31:41Z",
+ "uid": 1,
+ "user": "OpenGTAMap import",
+ "tags": {
+  "comment": "Lakes and ponds share their outline with the land around them: the water polygon is the inner ring of the grass, scrub or wetland multipolygon",
+  "created_by": "OpenGTAMap admin.py"
+ },
+ "changes_count": 6114,
+ "bbox": {
+  "min_lat": -0.066623832,
+  "max_lat": 0.081814999,
+  "min_lon": -0.081880832,
+  "max_lon": 0.017676663
+ }
+}

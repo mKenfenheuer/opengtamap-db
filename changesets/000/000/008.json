@@ -1,0 +1,18 @@
+{
+ "id": 8,
+ "created_at": "2026-11-27T08:16:37Z",
+ "closed_at": "2026-11-27T08:16:37Z",
+ "uid": 1,
+ "user": "OpenGTAMap import",
+ "tags": {
+  "comment": "Motorways the models drew point in the direction of travel (right-hand traffic: the opposite carriageway on the left; ramps from their junctions)",
+  "created_by": "OpenGTAMap admin.py"
+ },
+ "changes_count": 675,
+ "bbox": {
+  "min_lat": -0.066157482,
+  "max_lat": 0.071150737,
+  "min_lon": -0.067281182,
+  "max_lon": 0.014307851
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "id": 33,
+ "created_at": "2026-12-12T06:15:16Z",
+ "closed_at": "2026-12-12T06:15:17Z",
+ "uid": 5,
+ "user": "Stat",
+ "tags": {
+  "created_by": "iD 2.42.3",
+  "host": "https://opengtamap.org/edit",
+  "locale": "en-CA",
+  "imagery_used": "Custom (https://opengtamap.org/tiles/{zoom}/{x}/{y}.jpg )",
+  "changesets_count": "6",
+  "ideditor:walkthrough_progress": "welcome;navigation;startEditing",
+  "ideditor:walkthrough_started": "yes",
+  "comment": "SR-41: Added road name (Chastity Ave), added street parking designations and crossings, added speed limit",
+  "source": "survey"
+ },
+ "changes_count": 94,
+ "bbox": {
+  "min_lat": 0.02168307433278125,
+  "max_lat": 0.039049587,
+  "min_lon": -0.015358587,
+  "max_lon": -0.008564694
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "id": 10,
+ "created_at": "2026-11-27T09:23:09Z",
+ "closed_at": "2026-11-27T09:23:09Z",
+ "uid": 1,
+ "user": "OpenGTAMap import",
+ "tags": {
+  "comment": "Wetlands, farmland and industrial areas from the Yanis GTA VI Community Map (on GTADB); scrub and grass inside wetlands and fields take their kind; tagged ogm:review=model",
+  "created_by": "OpenGTAMap admin.py"
+ },
+ "changes_count": 13131,
+ "bbox": {
+  "min_lat": -0.063132128,
+  "max_lat": 0.08165252,
+  "min_lon": -0.083968785,
+  "max_lon": 0.019586724
+ }
+}

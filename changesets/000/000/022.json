@@ -1,0 +1,18 @@
+{
+ "id": 22,
+ "created_at": "2026-11-27T18:28:25Z",
+ "closed_at": "2026-11-27T18:28:25Z",
+ "uid": 1,
+ "user": "OpenGTAMap import",
+ "tags": {
+  "comment": "Road classes from the network: motorway connectors and exit/entry ramps as motorway_link, median ghost lines removed, through routes and numbered routes raised to primary/secondary/tertiary",
+  "created_by": "OpenGTAMap admin.py"
+ },
+ "changes_count": 2607,
+ "bbox": {
+  "min_lat": -0.066227765,
+  "max_lat": 0.073769314,
+  "min_lon": -0.079370284,
+  "max_lon": 0.018069529
+ }
+}

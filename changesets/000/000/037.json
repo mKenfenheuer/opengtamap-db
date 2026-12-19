@@ -1,0 +1,30 @@
+{
+ "id": 37,
+ "created_at": "2026-12-12T21:56:04Z",
+ "closed_at": "2026-12-12T21:56:04Z",
+ "uid": 5,
+ "user": "Stat",
+ "tags": {
+  "created_by": "iD 2.42.3",
+  "host": "https://opengtamap.org/edit",
+  "locale": "en-CA",
+  "imagery_used": "Custom (https://opengtamap.org/tiles/{zoom}/{x}/{y}.jpg )",
+  "ideditor:walkthrough_progress": "welcome;navigation;startEditing",
+  "ideditor:walkthrough_started": "yes",
+  "comment": "Clean up and designation work on CR 62 Westbound until port Gellhorn",
+  "source": "survey",
+  "changesets_count": "10",
+  "warnings:crossing_ways:building-highway": "2",
+  "resolved:disconnected_way:highway": "4",
+  "resolved:crossing_ways:highway-highway": "4",
+  "resolved:impossible_oneway:highway": "6",
+  "resolved:almost_junction:highway-highway": "2"
+ },
+ "changes_count": 329,
+ "bbox": {
+  "min_lat": 0.02020751,
+  "max_lat": 0.028445023,
+  "min_lon": -0.025543478,
+  "max_lon": -0.0003544678671245239
+ }
+}

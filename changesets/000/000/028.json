@@ -1,0 +1,25 @@
+{
+ "id": 28,
+ "created_at": "2026-12-11T01:27:07Z",
+ "closed_at": "2026-12-11T01:27:08Z",
+ "uid": 5,
+ "user": "Stat",
+ "tags": {
+  "created_by": "iD 2.42.3",
+  "host": "https://opengtamap.org/edit",
+  "locale": "en-CA",
+  "imagery_used": "Custom (https://opengtamap.org/tiles/{zoom}/{x}/{y}.jpg )",
+  "ideditor:walkthrough_progress": "welcome;navigation;startEditing",
+  "ideditor:walkthrough_started": "yes",
+  "source": "survey",
+  "changesets_count": "1",
+  "comment": "Details added on part of Route 70"
+ },
+ "changes_count": 6,
+ "bbox": {
+  "min_lat": 0.026122889,
+  "max_lat": 0.058956162,
+  "min_lon": -0.054356809,
+  "max_lon": -0.021060905
+ }
+}
