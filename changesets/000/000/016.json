@@ -1,0 +1,22 @@
+{
+ "id": 16,
+ "created_at": "2026-11-27T10:39:08Z",
+ "closed_at": "2026-11-27T10:39:09Z",
+ "uid": 3,
+ "user": "mKenfenheuer",
+ "tags": {
+  "created_by": "iD 2.42.3",
+  "host": "https://opengtamap.org/edit",
+  "locale": "en",
+  "imagery_used": "Custom (https://opengtamap.org/tiles/{zoom}/{x}/{y}.jpg )",
+  "comment": "Updates to water",
+  "changesets_count": "4"
+ },
+ "changes_count": 341,
+ "bbox": {
+  "min_lat": 0.036581744,
+  "max_lat": 0.041427633,
+  "min_lon": -0.022956601,
+  "max_lon": -0.018735208
+ }
+}

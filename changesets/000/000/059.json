@@ -1,0 +1,18 @@
+{
+ "id": 59,
+ "created_at": "2026-12-16T15:08:48Z",
+ "closed_at": "2026-12-16T15:17:37Z",
+ "uid": 1,
+ "user": "OpenGTAMap import",
+ "tags": {
+  "comment": "Join unchecked ways with identical tags: lines at two-way nodes, land cover along shared edges",
+  "created_by": "OpenGTAMap admin.py"
+ },
+ "changes_count": 26414,
+ "bbox": {
+  "min_lat": -0.065871755,
+  "max_lat": 0.079037839,
+  "min_lon": -0.082352677,
+  "max_lon": 0.018277474
+ }
+}

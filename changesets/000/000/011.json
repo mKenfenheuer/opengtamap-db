@@ -1,0 +1,18 @@
+{
+ "id": 11,
+ "created_at": "2026-11-27T09:42:27Z",
+ "closed_at": "2026-11-27T09:42:27Z",
+ "uid": 1,
+ "user": "OpenGTAMap import",
+ "tags": {
+  "comment": "Place names, districts and points of interest from GTADB landmarks (CC BY 4.0, gtadb.org and all contributors)",
+  "created_by": "OpenGTAMap admin.py"
+ },
+ "changes_count": 548,
+ "bbox": {
+  "min_lat": -0.065363107,
+  "max_lat": 0.074095718,
+  "min_lon": -0.081870014,
+  "max_lon": 0.022985843
+ }
+}
