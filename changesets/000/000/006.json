@@ -1,0 +1,23 @@
+{
+ "id": 6,
+ "created_at": "2026-11-25T16:41:00Z",
+ "closed_at": "2026-11-25T16:41:00Z",
+ "uid": 3,
+ "user": "mKenfenheuer",
+ "tags": {
+  "created_by": "iD 2.42.3",
+  "host": "https://opengtamap.org/edit",
+  "locale": "de",
+  "imagery_used": "Custom (https://opengtamap.org/tiles/{zoom}/{x}/{y}.jpg )",
+  "comment": "Fixes",
+  "changesets_count": "3",
+  "resolved:crossing_ways:highway-highway": "3"
+ },
+ "changes_count": 171,
+ "bbox": {
+  "min_lat": -0.0320124,
+  "max_lat": -0.0290475,
+  "min_lon": -0.0263059,
+  "max_lon": -0.023585
+ }
+}

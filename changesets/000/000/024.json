@@ -1,0 +1,18 @@
+{
+ "id": 24,
+ "created_at": "2026-11-27T18:38:32Z",
+ "closed_at": "2026-11-27T18:38:32Z",
+ "uid": 1,
+ "user": "OpenGTAMap import",
+ "tags": {
+  "comment": "Runways and airport grounds from the Yanis map (aeroway=runway with width and ref, aeroway=aerodrome named after GTADB); road bits drawn on runways removed",
+  "created_by": "OpenGTAMap admin.py"
+ },
+ "changes_count": 275,
+ "bbox": {
+  "min_lat": -0.064875313,
+  "max_lat": 0.000933502,
+  "min_lon": -0.068648021,
+  "max_lon": -0.013295545
+ }
+}

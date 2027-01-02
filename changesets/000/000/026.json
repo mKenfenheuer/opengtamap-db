@@ -1,0 +1,18 @@
+{
+ "id": 26,
+ "created_at": "2026-11-27T18:43:41Z",
+ "closed_at": "2026-11-27T18:43:41Z",
+ "uid": 1,
+ "user": "OpenGTAMap import",
+ "tags": {
+  "comment": "Residential and commercial areas from the clusters of buildings, cut along the main roads",
+  "created_by": "OpenGTAMap admin.py"
+ },
+ "changes_count": 12188,
+ "bbox": {
+  "min_lat": -0.06080177,
+  "max_lat": 0.072759977,
+  "min_lon": -0.069749172,
+  "max_lon": 0.019299477
+ }
+}

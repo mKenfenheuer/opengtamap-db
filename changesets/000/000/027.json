@@ -1,0 +1,18 @@
+{
+ "id": 27,
+ "created_at": "2026-11-27T19:17:10Z",
+ "closed_at": "2026-11-27T19:17:10Z",
+ "uid": 1,
+ "user": "OpenGTAMap import",
+ "tags": {
+  "comment": "Street names taken off motorways where they belong to the streets beside or below; route numbers on roads whose class changed",
+  "created_by": "OpenGTAMap admin.py"
+ },
+ "changes_count": 100,
+ "bbox": {
+  "min_lat": -0.058852857,
+  "max_lat": 0.071644808,
+  "min_lon": -0.052536385,
+  "max_lon": 0.014247215
+ }
+}

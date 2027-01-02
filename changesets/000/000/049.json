@@ -1,0 +1,26 @@
+{
+ "id": 49,
+ "created_at": "2026-12-15T03:28:54Z",
+ "closed_at": "2026-12-15T03:28:56Z",
+ "uid": 5,
+ "user": "Stat",
+ "tags": {
+  "created_by": "iD 2.42.3",
+  "host": "https://opengtamap.org/edit",
+  "locale": "en",
+  "imagery_used": "GTA VI map (GTADB)",
+  "comment": "Clean up and adding details to a generic farm at the Belville entrance",
+  "changesets_count": "18",
+  "ideditor:walkthrough_progress": "welcome;navigation;startEditing",
+  "ideditor:walkthrough_started": "yes",
+  "source": "survey",
+  "warnings:disconnected_way:highway": "1"
+ },
+ "changes_count": 146,
+ "bbox": {
+  "min_lat": 0.02473949,
+  "max_lat": 0.026194754,
+  "min_lon": -0.018437837,
+  "max_lon": -0.015231364249638245
+ }
+}

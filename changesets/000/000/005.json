@@ -1,0 +1,18 @@
+{
+ "id": 5,
+ "created_at": "2026-11-25T16:21:25Z",
+ "closed_at": "2026-11-25T16:21:26Z",
+ "uid": 4,
+ "user": "Claude-Assistant",
+ "tags": {
+  "comment": "Downtown: straighten a street hooked at a driveway, remove a kink",
+  "created_by": "Claude-Assistant (screenshot review)"
+ },
+ "changes_count": 20,
+ "bbox": {
+  "min_lat": -0.0017258,
+  "max_lat": -0.0004705,
+  "min_lon": -0.0059835,
+  "max_lon": -0.0047827
+ }
+}

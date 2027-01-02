@@ -1,0 +1,18 @@
+{
+ "id": 48,
+ "created_at": "2026-12-14T12:14:39Z",
+ "closed_at": "2026-12-14T12:22:04Z",
+ "uid": 1,
+ "user": "OpenGTAMap import",
+ "tags": {
+  "comment": "Water from the surface model round 3: shallow water, lakes and marsh channels; islands as inner rings of the water, lakes as inner rings of the land around them. Only areas no mapper has checked.",
+  "created_by": "OpenGTAMap admin.py"
+ },
+ "changes_count": 79841,
+ "bbox": {
+  "min_lat": -0.038736337,
+  "max_lat": 0.046564984,
+  "min_lon": -0.055033569,
+  "max_lon": -0.003790548
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "id": 54,
+ "created_at": "2026-12-15T05:28:57Z",
+ "closed_at": "2026-12-15T05:28:59Z",
+ "uid": 5,
+ "user": "Stat",
+ "tags": {
+  "created_by": "iD 2.42.3",
+  "host": "https://opengtamap.org/edit",
+  "locale": "en",
+  "imagery_used": "GTA VI map (GTADB)",
+  "comment": "Touch up on a private row of houses north of Belville",
+  "changesets_count": "23",
+  "ideditor:walkthrough_progress": "welcome;navigation;startEditing",
+  "ideditor:walkthrough_started": "yes",
+  "source": "survey",
+  "resolved:crossing_ways:building-building": "2"
+ },
+ "changes_count": 233,
+ "bbox": {
+  "min_lat": 0.027295119074460493,
+  "max_lat": 0.028337226,
+  "min_lon": -0.013353396,
+  "max_lon": -0.012152007220521423
+ }
+}

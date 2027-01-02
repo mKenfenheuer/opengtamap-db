@@ -1,0 +1,24 @@
+{
+ "id": 34,
+ "created_at": "2026-12-12T06:21:02Z",
+ "closed_at": "2026-12-12T06:21:02Z",
+ "uid": 5,
+ "user": "Stat",
+ "tags": {
+  "created_by": "iD 2.42.3",
+  "host": "https://opengtamap.org/edit",
+  "locale": "en-CA",
+  "imagery_used": "Custom (https://opengtamap.org/tiles/{zoom}/{x}/{y}.jpg )",
+  "changesets_count": "7",
+  "ideditor:walkthrough_progress": "welcome;navigation;startEditing",
+  "ideditor:walkthrough_started": "yes",
+  "comment": "Fixed mistake that caused the road to show up as \"SR-41\" on the map instead of just \"41\" by removing the \"-\" from the name"
+ },
+ "changes_count": 38,
+ "bbox": {
+  "min_lat": 0.02168307433278125,
+  "max_lat": 0.03875702229175061,
+  "min_lon": -0.0135829786831409,
+  "max_lon": -0.011251676
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "id": 15,
+ "created_at": "2026-11-27T10:29:25Z",
+ "closed_at": "2026-11-27T10:29:25Z",
+ "uid": 1,
+ "user": "OpenGTAMap import",
+ "tags": {
+  "comment": "Level crossings where the new railways cross roads; Metrorail and Metromover on layer 1 (elevated)",
+  "created_by": "OpenGTAMap admin.py"
+ },
+ "changes_count": 469,
+ "bbox": {
+  "min_lat": -0.019112387,
+  "max_lat": 0.070041322,
+  "min_lon": -0.071869386,
+  "max_lon": 0.000556953
+ }
+}

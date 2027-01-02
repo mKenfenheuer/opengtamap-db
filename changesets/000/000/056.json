@@ -1,0 +1,18 @@
+{
+ "id": 56,
+ "created_at": "2026-12-15T06:34:14Z",
+ "closed_at": "2026-12-15T06:38:52Z",
+ "uid": 1,
+ "user": "OpenGTAMap import",
+ "tags": {
+  "comment": "Overlapping land cover areas from different model runs resolved by what the surface model sees. Only areas no mapper has checked.",
+  "created_by": "OpenGTAMap admin.py"
+ },
+ "changes_count": 75180,
+ "bbox": {
+  "min_lat": -0.067100082,
+  "max_lat": 0.083058637,
+  "min_lon": -0.084190981,
+  "max_lon": 0.017632324
+ }
+}

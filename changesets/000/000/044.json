@@ -1,0 +1,27 @@
+{
+ "id": 44,
+ "created_at": "2026-12-13T19:23:02Z",
+ "closed_at": "2026-12-13T19:23:03Z",
+ "uid": 5,
+ "user": "Stat",
+ "tags": {
+  "comment": "Clean up and optimization on US 70",
+  "created_by": "iD 2.42.3",
+  "host": "https://opengtamap.org/edit",
+  "locale": "en",
+  "imagery_used": "GTA VI map (GTADB)",
+  "ideditor:walkthrough_progress": "welcome;navigation;startEditing",
+  "ideditor:walkthrough_started": "yes",
+  "changesets_count": "17",
+  "warnings:crossing_ways:highway-highway": "5",
+  "resolved:disconnected_way:highway": "1",
+  "resolved:close_nodes:vertices": "1"
+ },
+ "changes_count": 277,
+ "bbox": {
+  "min_lat": 0.024020841,
+  "max_lat": 0.03682878331341847,
+  "min_lon": -0.02556656639311541,
+  "max_lon": 0.003407014210737746
+ }
+}

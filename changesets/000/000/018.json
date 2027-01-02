@@ -1,0 +1,18 @@
+{
+ "id": 18,
+ "created_at": "2026-11-27T11:31:40Z",
+ "closed_at": "2026-11-27T11:31:40Z",
+ "uid": 1,
+ "user": "OpenGTAMap import",
+ "tags": {
+  "comment": "Islands share their outline with the water: their land cover polygon is the inner ring of the water multipolygon (as mapped by hand on the first islands)",
+  "created_by": "OpenGTAMap admin.py"
+ },
+ "changes_count": 586,
+ "bbox": {
+  "min_lat": -0.046699538,
+  "max_lat": 0.066643469,
+  "min_lon": -0.058695962,
+  "max_lon": -0.006652936
+ }
+}

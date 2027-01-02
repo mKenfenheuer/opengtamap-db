@@ -1,0 +1,22 @@
+{
+ "id": 46,
+ "created_at": "2026-12-13T19:47:40Z",
+ "closed_at": "2026-12-13T19:47:41Z",
+ "uid": 3,
+ "user": "mKenfenheuer",
+ "tags": {
+  "created_by": "iD 2.42.3",
+  "host": "https://opengtamap.org/edit",
+  "locale": "en",
+  "imagery_used": "GTA VI map (GTADB)",
+  "comment": "Update Port Gellhorn",
+  "changesets_count": "7"
+ },
+ "changes_count": 1,
+ "bbox": {
+  "min_lat": 0.03402869084808817,
+  "max_lat": 0.03402869084808817,
+  "min_lon": -0.05922948049671231,
+  "max_lon": -0.05922948049671231
+ }
+}

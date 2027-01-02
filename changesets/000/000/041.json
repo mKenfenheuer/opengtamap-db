@@ -1,0 +1,27 @@
+{
+ "id": 41,
+ "created_at": "2026-12-13T18:40:27Z",
+ "closed_at": "2026-12-13T18:40:28Z",
+ "uid": 5,
+ "user": "Stat",
+ "tags": {
+  "created_by": "iD 2.42.3",
+  "host": "https://opengtamap.org/edit",
+  "locale": "en",
+  "imagery_used": "GTA VI map (GTADB)",
+  "comment": "Cleaned up a body of water south of Belleville",
+  "ideditor:walkthrough_progress": "welcome;navigation;startEditing",
+  "ideditor:walkthrough_started": "yes",
+  "source": "aerial imagery",
+  "changesets_count": "14",
+  "resolved:crossing_ways:building-building": "1",
+  "resolved:disconnected_way:highway": "3"
+ },
+ "changes_count": 917,
+ "bbox": {
+  "min_lat": 0.018982456,
+  "max_lat": 0.024779095,
+  "min_lon": -0.023254677,
+  "max_lon": -0.016271267
+ }
+}

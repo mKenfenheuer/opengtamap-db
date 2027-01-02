@@ -1,0 +1,39 @@
+{
+ "name": "OpenGTAMap database",
+ "site": "https://opengtamap.org",
+ "mirror": "https://github.com/mKenfenheuer/opengtamap-db",
+ "licence": "ODbL-1.0",
+ "attribution": "© OpenGTAMap contributors",
+ "sequence": 59,
+ "files": [
+  {
+   "path": "latest/leonida.osm.gz",
+   "size": 22241942,
+   "sha256": "31e8ee52c059fe46d372ce830ccfebaf70375cfc2b87e6f14fe1fd614ad74676"
+  },
+  {
+   "path": "latest/leonida.geojson.gz",
+   "size": 15387489,
+   "sha256": "2c401904ade1d374d3c566b75c74bcd54a8295cfda49444f3d0db4bf67813c58"
+  },
+  {
+   "path": "latest/state.txt",
+   "size": 49,
+   "sha256": "a2287ca8c00c788f234308c2ba74340b78f5f3bcec83f52631f5f5303c023388"
+  },
+  {
+   "path": "changesets/index.json",
+   "size": 26302,
+   "sha256": "808d31db072d25d035f68a05b3b81dc78500dc838aad6357c46120c882c4c6b2"
+  },
+  {
+   "path": "changesets/state.txt",
+   "size": 49,
+   "sha256": "a2287ca8c00c788f234308c2ba74340b78f5f3bcec83f52631f5f5303c023388"
+  }
+ ],
+ "changesets": {
+  "count": 59,
+  "index": "changesets/index.json"
+ }
+}

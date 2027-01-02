@@ -1,0 +1,26 @@
+{
+ "id": 52,
+ "created_at": "2026-12-15T04:45:47Z",
+ "closed_at": "2026-12-15T04:45:50Z",
+ "uid": 5,
+ "user": "Stat",
+ "tags": {
+  "created_by": "iD 2.42.3",
+  "host": "https://opengtamap.org/edit",
+  "locale": "en",
+  "imagery_used": "GTA VI map (GTADB)",
+  "comment": "Works on Prosperity St, Belville",
+  "changesets_count": "21",
+  "ideditor:walkthrough_progress": "welcome;navigation;startEditing",
+  "ideditor:walkthrough_started": "yes",
+  "source": "survey",
+  "resolved:crossing_ways:building-highway": "2"
+ },
+ "changes_count": 203,
+ "bbox": {
+  "min_lat": 0.023332789,
+  "max_lat": 0.02792999240882393,
+  "min_lon": -0.015358587,
+  "max_lon": -0.008469338280246352
+ }
+}
